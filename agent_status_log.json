@@ -1,0 +1,190 @@
+{"time": "13:42:44", "agent": "System", "message": "Starting BrandPulse analysis..."}
+{"time": "13:42:44", "agent": "System", "message": "Fetched 101 posts from API"}
+{"time": "13:42:44", "agent": "System", "message": "Posts shuffled to produce dynamic output"}
+{"time": "13:42:44", "agent": "System", "message": "\u26a0\ufe0f 40 empty posts skipped"}
+{"time": "13:42:44", "agent": "System", "message": "61 valid posts ready for analysis"}
+{"time": "13:42:44", "agent": "SentimentAgent", "message": "Loading transformer model..."}
+{"time": "13:42:45", "agent": "MonitoringAgent", "message": "Received 61 posts"}
+{"time": "13:42:45", "agent": "MonitoringAgent", "message": "Sending post 84 to SentimentAgent"}
+{"time": "13:42:45", "agent": "SentimentAgent", "message": "Analyzing post 84"}
+{"time": "13:42:46", "agent": "SentimentAgent", "message": "Post 84 \u2192 negative (-0.9931614398956299)"}
+{"time": "13:42:46", "agent": "MonitoringAgent", "message": "Sending post 21 to SentimentAgent"}
+{"time": "13:42:46", "agent": "SentimentAgent", "message": "Analyzing post 21"}
+{"time": "13:42:46", "agent": "SentimentAgent", "message": "Post 21 \u2192 negative (-0.962202787399292)"}
+{"time": "13:42:46", "agent": "MonitoringAgent", "message": "Sending post 51 to SentimentAgent"}
+{"time": "13:42:46", "agent": "SentimentAgent", "message": "Analyzing post 51"}
+{"time": "13:42:47", "agent": "SentimentAgent", "message": "Post 51 \u2192 positive (0.8875031471252441)"}
+{"time": "13:42:47", "agent": "MonitoringAgent", "message": "Sending post 71 to SentimentAgent"}
+{"time": "13:42:47", "agent": "SentimentAgent", "message": "Analyzing post 71"}
+{"time": "13:42:47", "agent": "SentimentAgent", "message": "Post 71 \u2192 negative (-0.9934883117675781)"}
+{"time": "13:42:47", "agent": "MonitoringAgent", "message": "Sending post 88 to SentimentAgent"}
+{"time": "13:42:47", "agent": "SentimentAgent", "message": "Analyzing post 88"}
+{"time": "13:42:47", "agent": "SentimentAgent", "message": "Post 88 \u2192 negative (-0.999232292175293)"}
+{"time": "13:42:47", "agent": "MonitoringAgent", "message": "Sending post 67 to SentimentAgent"}
+{"time": "13:42:47", "agent": "SentimentAgent", "message": "Analyzing post 67"}
+{"time": "13:42:47", "agent": "SentimentAgent", "message": "Post 67 \u2192 negative (-0.9931915402412415)"}
+{"time": "13:42:48", "agent": "MonitoringAgent", "message": "Sending post 94 to SentimentAgent"}
+{"time": "13:42:48", "agent": "SentimentAgent", "message": "Analyzing post 94"}
+{"time": "13:42:48", "agent": "SentimentAgent", "message": "Post 94 \u2192 negative (-0.9872408509254456)"}
+{"time": "13:42:48", "agent": "MonitoringAgent", "message": "Sending post 61 to SentimentAgent"}
+{"time": "13:42:48", "agent": "SentimentAgent", "message": "Analyzing post 61"}
+{"time": "13:42:48", "agent": "SentimentAgent", "message": "Post 61 \u2192 negative (-0.9686041474342346)"}
+{"time": "13:42:48", "agent": "MonitoringAgent", "message": "Sending post 98 to SentimentAgent"}
+{"time": "13:42:48", "agent": "SentimentAgent", "message": "Analyzing post 98"}
+{"time": "13:42:48", "agent": "SentimentAgent", "message": "Post 98 \u2192 positive (0.9842442274093628)"}
+{"time": "13:42:49", "agent": "MonitoringAgent", "message": "Sending post 68 to SentimentAgent"}
+{"time": "13:42:49", "agent": "SentimentAgent", "message": "Analyzing post 68"}
+{"time": "13:42:49", "agent": "SentimentAgent", "message": "Post 68 \u2192 negative (-0.9947688579559326)"}
+{"time": "13:42:49", "agent": "MonitoringAgent", "message": "Sending post 78 to SentimentAgent"}
+{"time": "13:42:49", "agent": "SentimentAgent", "message": "Analyzing post 78"}
+{"time": "13:42:49", "agent": "SentimentAgent", "message": "Post 78 \u2192 negative (-0.9964624047279358)"}
+{"time": "13:42:49", "agent": "MonitoringAgent", "message": "Sending post 93 to SentimentAgent"}
+{"time": "13:42:49", "agent": "SentimentAgent", "message": "Analyzing post 93"}
+{"time": "13:42:49", "agent": "SentimentAgent", "message": "Post 93 \u2192 negative (-0.9693843126296997)"}
+{"time": "13:42:49", "agent": "MonitoringAgent", "message": "Sending post 87 to SentimentAgent"}
+{"time": "13:42:49", "agent": "SentimentAgent", "message": "Analyzing post 87"}
+{"time": "13:42:49", "agent": "SentimentAgent", "message": "Post 87 \u2192 negative (-0.9986467957496643)"}
+{"time": "13:42:49", "agent": "MonitoringAgent", "message": "Sending post 56 to SentimentAgent"}
+{"time": "13:42:49", "agent": "SentimentAgent", "message": "Analyzing post 56"}
+{"time": "13:42:50", "agent": "SentimentAgent", "message": "Post 56 \u2192 positive (0.8927371501922607)"}
+{"time": "13:42:50", "agent": "MonitoringAgent", "message": "Skipping empty post 97"}
+{"time": "13:42:50", "agent": "MonitoringAgent", "message": "Sending post 22 to SentimentAgent"}
+{"time": "13:42:50", "agent": "SentimentAgent", "message": "Analyzing post 22"}
+{"time": "13:42:50", "agent": "SentimentAgent", "message": "Post 22 \u2192 positive (0.9998775720596313)"}
+{"time": "13:42:50", "agent": "MonitoringAgent", "message": "Sending post 62 to SentimentAgent"}
+{"time": "13:42:50", "agent": "SentimentAgent", "message": "Analyzing post 62"}
+{"time": "13:42:50", "agent": "SentimentAgent", "message": "Post 62 \u2192 negative (-0.8785870671272278)"}
+{"time": "13:42:50", "agent": "MonitoringAgent", "message": "Sending post 85 to SentimentAgent"}
+{"time": "13:42:50", "agent": "SentimentAgent", "message": "Analyzing post 85"}
+{"time": "13:42:51", "agent": "SentimentAgent", "message": "Post 85 \u2192 negative (-0.9997108578681946)"}
+{"time": "13:42:51", "agent": "MonitoringAgent", "message": "Sending post 54 to SentimentAgent"}
+{"time": "13:42:51", "agent": "SentimentAgent", "message": "Analyzing post 54"}
+{"time": "13:42:51", "agent": "SentimentAgent", "message": "Post 54 \u2192 positive (0.7278537750244141)"}
+{"time": "13:42:51", "agent": "MonitoringAgent", "message": "Sending post 55 to SentimentAgent"}
+{"time": "13:42:51", "agent": "SentimentAgent", "message": "Analyzing post 55"}
+{"time": "13:42:51", "agent": "SentimentAgent", "message": "Post 55 \u2192 negative (-0.9985608458518982)"}
+{"time": "13:42:51", "agent": "MonitoringAgent", "message": "Sending post 82 to SentimentAgent"}
+{"time": "13:42:51", "agent": "SentimentAgent", "message": "Analyzing post 82"}
+{"time": "13:42:51", "agent": "SentimentAgent", "message": "Post 82 \u2192 negative (-0.9982661604881287)"}
+{"time": "13:42:51", "agent": "MonitoringAgent", "message": "Sending post 99 to SentimentAgent"}
+{"time": "13:42:51", "agent": "SentimentAgent", "message": "Analyzing post 99"}
+{"time": "13:42:51", "agent": "SentimentAgent", "message": "Post 99 \u2192 negative (-0.9994930028915405)"}
+{"time": "13:42:52", "agent": "MonitoringAgent", "message": "Sending post 80 to SentimentAgent"}
+{"time": "13:42:52", "agent": "SentimentAgent", "message": "Analyzing post 80"}
+{"time": "13:42:52", "agent": "SentimentAgent", "message": "Post 80 \u2192 positive (0.6623392701148987)"}
+{"time": "13:42:52", "agent": "MonitoringAgent", "message": "Sending post 81 to SentimentAgent"}
+{"time": "13:42:52", "agent": "SentimentAgent", "message": "Analyzing post 81"}
+{"time": "13:42:52", "agent": "SentimentAgent", "message": "Post 81 \u2192 negative (-0.9975511431694031)"}
+{"time": "13:42:52", "agent": "MonitoringAgent", "message": "Sending post 86 to SentimentAgent"}
+{"time": "13:42:52", "agent": "SentimentAgent", "message": "Analyzing post 86"}
+{"time": "13:42:52", "agent": "SentimentAgent", "message": "Post 86 \u2192 negative (-0.9669187664985657)"}
+{"time": "13:42:52", "agent": "MonitoringAgent", "message": "Sending post 66 to SentimentAgent"}
+{"time": "13:42:52", "agent": "SentimentAgent", "message": "Analyzing post 66"}
+{"time": "13:42:52", "agent": "SentimentAgent", "message": "Post 66 \u2192 negative (-0.9715139269828796)"}
+{"time": "13:42:53", "agent": "MonitoringAgent", "message": "Sending post 65 to SentimentAgent"}
+{"time": "13:42:53", "agent": "SentimentAgent", "message": "Analyzing post 65"}
+{"time": "13:42:53", "agent": "SentimentAgent", "message": "Post 65 \u2192 negative (-0.9970226883888245)"}
+{"time": "13:42:53", "agent": "MonitoringAgent", "message": "Sending post 25 to SentimentAgent"}
+{"time": "13:42:53", "agent": "SentimentAgent", "message": "Analyzing post 25"}
+{"time": "13:42:53", "agent": "SentimentAgent", "message": "Post 25 \u2192 positive (0.9945652484893799)"}
+{"time": "13:42:53", "agent": "MonitoringAgent", "message": "Sending post 50 to SentimentAgent"}
+{"time": "13:42:53", "agent": "SentimentAgent", "message": "Analyzing post 50"}
+{"time": "13:42:53", "agent": "SentimentAgent", "message": "Post 50 \u2192 negative (-0.9905785918235779)"}
+{"time": "13:42:53", "agent": "MonitoringAgent", "message": "Sending post 63 to SentimentAgent"}
+{"time": "13:42:53", "agent": "SentimentAgent", "message": "Analyzing post 63"}
+{"time": "13:42:53", "agent": "SentimentAgent", "message": "Post 63 \u2192 negative (-0.9890004396438599)"}
+{"time": "13:42:53", "agent": "MonitoringAgent", "message": "Sending post 53 to SentimentAgent"}
+{"time": "13:42:53", "agent": "SentimentAgent", "message": "Analyzing post 53"}
+{"time": "13:42:54", "agent": "SentimentAgent", "message": "Post 53 \u2192 negative (-0.9935230016708374)"}
+{"time": "13:42:54", "agent": "MonitoringAgent", "message": "Sending post 100 to SentimentAgent"}
+{"time": "13:42:54", "agent": "SentimentAgent", "message": "Analyzing post 100"}
+{"time": "13:42:54", "agent": "SentimentAgent", "message": "Post 100 \u2192 negative (-0.9224851131439209)"}
+{"time": "13:42:54", "agent": "MonitoringAgent", "message": "Sending post 90 to SentimentAgent"}
+{"time": "13:42:54", "agent": "SentimentAgent", "message": "Analyzing post 90"}
+{"time": "13:42:54", "agent": "SentimentAgent", "message": "Post 90 \u2192 negative (-0.9960391521453857)"}
+{"time": "13:42:54", "agent": "MonitoringAgent", "message": "Sending post 23 to SentimentAgent"}
+{"time": "13:42:54", "agent": "SentimentAgent", "message": "Analyzing post 23"}
+{"time": "13:42:54", "agent": "SentimentAgent", "message": "Post 23 \u2192 positive (0.997194766998291)"}
+{"time": "13:42:54", "agent": "MonitoringAgent", "message": "Sending post 64 to SentimentAgent"}
+{"time": "13:42:54", "agent": "SentimentAgent", "message": "Analyzing post 64"}
+{"time": "13:42:54", "agent": "SentimentAgent", "message": "Post 64 \u2192 negative (-0.9997778534889221)"}
+{"time": "13:42:55", "agent": "MonitoringAgent", "message": "Sending post 26 to SentimentAgent"}
+{"time": "13:42:55", "agent": "SentimentAgent", "message": "Analyzing post 26"}
+{"time": "13:42:55", "agent": "SentimentAgent", "message": "Post 26 \u2192 negative (-0.9770063757896423)"}
+{"time": "13:42:55", "agent": "MonitoringAgent", "message": "Sending post 52 to SentimentAgent"}
+{"time": "13:42:55", "agent": "SentimentAgent", "message": "Analyzing post 52"}
+{"time": "13:42:55", "agent": "SentimentAgent", "message": "Post 52 \u2192 positive (0.9563881754875183)"}
+{"time": "13:42:55", "agent": "MonitoringAgent", "message": "Sending post 72 to SentimentAgent"}
+{"time": "13:42:55", "agent": "SentimentAgent", "message": "Analyzing post 72"}
+{"time": "13:42:55", "agent": "SentimentAgent", "message": "Post 72 \u2192 negative (-0.9981587529182434)"}
+{"time": "13:42:55", "agent": "MonitoringAgent", "message": "Sending post 70 to SentimentAgent"}
+{"time": "13:42:55", "agent": "SentimentAgent", "message": "Analyzing post 70"}
+{"time": "13:42:55", "agent": "SentimentAgent", "message": "Post 70 \u2192 positive (0.8778053522109985)"}
+{"time": "13:42:56", "agent": "MonitoringAgent", "message": "Sending post 47 to SentimentAgent"}
+{"time": "13:42:56", "agent": "SentimentAgent", "message": "Analyzing post 47"}
+{"time": "13:42:56", "agent": "SentimentAgent", "message": "Post 47 \u2192 negative (-0.8091722130775452)"}
+{"time": "13:42:56", "agent": "MonitoringAgent", "message": "Sending post 73 to SentimentAgent"}
+{"time": "13:42:56", "agent": "SentimentAgent", "message": "Analyzing post 73"}
+{"time": "13:42:56", "agent": "SentimentAgent", "message": "Post 73 \u2192 negative (-0.9941889047622681)"}
+{"time": "13:42:56", "agent": "MonitoringAgent", "message": "Sending post 89 to SentimentAgent"}
+{"time": "13:42:56", "agent": "SentimentAgent", "message": "Analyzing post 89"}
+{"time": "13:42:56", "agent": "SentimentAgent", "message": "Post 89 \u2192 positive (0.9803223013877869)"}
+{"time": "13:42:57", "agent": "MonitoringAgent", "message": "Sending post 75 to SentimentAgent"}
+{"time": "13:42:57", "agent": "SentimentAgent", "message": "Analyzing post 75"}
+{"time": "13:42:57", "agent": "SentimentAgent", "message": "Post 75 \u2192 negative (-0.9997469782829285)"}
+{"time": "13:42:57", "agent": "MonitoringAgent", "message": "Sending post 48 to SentimentAgent"}
+{"time": "13:42:57", "agent": "SentimentAgent", "message": "Analyzing post 48"}
+{"time": "13:42:57", "agent": "SentimentAgent", "message": "Post 48 \u2192 negative (-0.9963397979736328)"}
+{"time": "13:42:57", "agent": "MonitoringAgent", "message": "Sending post 101 to SentimentAgent"}
+{"time": "13:42:57", "agent": "SentimentAgent", "message": "Analyzing post 101"}
+{"time": "13:42:57", "agent": "SentimentAgent", "message": "Post 101 \u2192 negative (-0.962503969669342)"}
+{"time": "13:42:57", "agent": "MonitoringAgent", "message": "Sending post 76 to SentimentAgent"}
+{"time": "13:42:57", "agent": "SentimentAgent", "message": "Analyzing post 76"}
+{"time": "13:42:57", "agent": "SentimentAgent", "message": "Post 76 \u2192 negative (-0.985225260257721)"}
+{"time": "13:42:58", "agent": "MonitoringAgent", "message": "Sending post 24 to SentimentAgent"}
+{"time": "13:42:58", "agent": "SentimentAgent", "message": "Analyzing post 24"}
+{"time": "13:42:58", "agent": "SentimentAgent", "message": "Post 24 \u2192 positive (0.9944319128990173)"}
+{"time": "13:42:58", "agent": "MonitoringAgent", "message": "Sending post 92 to SentimentAgent"}
+{"time": "13:42:58", "agent": "SentimentAgent", "message": "Analyzing post 92"}
+{"time": "13:42:58", "agent": "SentimentAgent", "message": "Post 92 \u2192 negative (-0.9955457448959351)"}
+{"time": "13:42:58", "agent": "MonitoringAgent", "message": "Sending post 83 to SentimentAgent"}
+{"time": "13:42:58", "agent": "SentimentAgent", "message": "Analyzing post 83"}
+{"time": "13:42:58", "agent": "SentimentAgent", "message": "Post 83 \u2192 negative (-0.9997267127037048)"}
+{"time": "13:42:58", "agent": "MonitoringAgent", "message": "Sending post 59 to SentimentAgent"}
+{"time": "13:42:58", "agent": "SentimentAgent", "message": "Analyzing post 59"}
+{"time": "13:42:58", "agent": "SentimentAgent", "message": "Post 59 \u2192 negative (-0.986851155757904)"}
+{"time": "13:42:59", "agent": "MonitoringAgent", "message": "Sending post 91 to SentimentAgent"}
+{"time": "13:42:59", "agent": "SentimentAgent", "message": "Analyzing post 91"}
+{"time": "13:42:59", "agent": "SentimentAgent", "message": "Post 91 \u2192 positive (0.526532769203186)"}
+{"time": "13:42:59", "agent": "MonitoringAgent", "message": "Sending post 79 to SentimentAgent"}
+{"time": "13:42:59", "agent": "SentimentAgent", "message": "Analyzing post 79"}
+{"time": "13:42:59", "agent": "SentimentAgent", "message": "Post 79 \u2192 negative (-0.995914876461029)"}
+{"time": "13:42:59", "agent": "MonitoringAgent", "message": "Sending post 69 to SentimentAgent"}
+{"time": "13:42:59", "agent": "SentimentAgent", "message": "Analyzing post 69"}
+{"time": "13:42:59", "agent": "SentimentAgent", "message": "Post 69 \u2192 negative (-0.9637670516967773)"}
+{"time": "13:42:59", "agent": "MonitoringAgent", "message": "Sending post 95 to SentimentAgent"}
+{"time": "13:42:59", "agent": "SentimentAgent", "message": "Analyzing post 95"}
+{"time": "13:42:59", "agent": "SentimentAgent", "message": "Post 95 \u2192 negative (-0.993287980556488)"}
+{"time": "13:42:59", "agent": "MonitoringAgent", "message": "Sending post 57 to SentimentAgent"}
+{"time": "13:42:59", "agent": "SentimentAgent", "message": "Analyzing post 57"}
+{"time": "13:42:59", "agent": "SentimentAgent", "message": "Post 57 \u2192 negative (-0.9993471503257751)"}
+{"time": "13:43:00", "agent": "MonitoringAgent", "message": "Sending post 77 to SentimentAgent"}
+{"time": "13:43:00", "agent": "SentimentAgent", "message": "Analyzing post 77"}
+{"time": "13:43:00", "agent": "SentimentAgent", "message": "Post 77 \u2192 negative (-0.9974608421325684)"}
+{"time": "13:43:00", "agent": "MonitoringAgent", "message": "Sending post 74 to SentimentAgent"}
+{"time": "13:43:00", "agent": "SentimentAgent", "message": "Analyzing post 74"}
+{"time": "13:43:00", "agent": "SentimentAgent", "message": "Post 74 \u2192 negative (-0.9996395111083984)"}
+{"time": "13:43:00", "agent": "MonitoringAgent", "message": "Sending post 60 to SentimentAgent"}
+{"time": "13:43:00", "agent": "SentimentAgent", "message": "Analyzing post 60"}
+{"time": "13:43:00", "agent": "SentimentAgent", "message": "Post 60 \u2192 negative (-0.9985917210578918)"}
+{"time": "13:43:00", "agent": "MonitoringAgent", "message": "Sending post 96 to SentimentAgent"}
+{"time": "13:43:00", "agent": "SentimentAgent", "message": "Analyzing post 96"}
+{"time": "13:43:00", "agent": "SentimentAgent", "message": "Post 96 \u2192 negative (-0.9866213798522949)"}
+{"time": "13:43:01", "agent": "MonitoringAgent", "message": "Sending post 49 to SentimentAgent"}
+{"time": "13:43:01", "agent": "SentimentAgent", "message": "Analyzing post 49"}
+{"time": "13:43:01", "agent": "SentimentAgent", "message": "Post 49 \u2192 negative (-0.8035470843315125)"}
+{"time": "13:43:01", "agent": "MonitoringAgent", "message": "Sending post 58 to SentimentAgent"}
+{"time": "13:43:01", "agent": "SentimentAgent", "message": "Analyzing post 58"}
+{"time": "13:43:01", "agent": "SentimentAgent", "message": "Post 58 \u2192 positive (0.6347488164901733)"}
+{"time": "13:43:01", "agent": "ReportAgent", "message": "Generated summary and responses"}
+{"time": "13:43:01", "agent": "System", "message": "\u2705 Analysis complete! Results saved to brandpulse_output.json"}

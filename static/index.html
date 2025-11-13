@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Brand Reputation Checker</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    input { padding: 8px; width: 200px; }
+    button { padding: 8px 12px; margin-left: 10px; }
+    pre { background: #f4f4f4; padding: 10px; border-radius: 5px; max-height: 400px; overflow: auto; }
+  </style>
+</head>
+<body>
+  <h2>Brand Reputation Checker</h2>
+  <input type="text" id="brandInput" placeholder="Enter brand name">
+  <button onclick="fetchBrand()">Check</button>
+
+  <h3>Results:</h3>
+  <pre id="output">Enter a brand and click "Check".</pre>
+
+  <script>
+    async function fetchBrand() {
+      const brand = document.getElementById("brandInput").value;
+      if (!brand) {
+        alert("Please enter a brand name!");
+        return;
+      }
+
+      document.getElementById("output").textContent = "Fetching data...";
+
+      try {
+        const response = await fetch("http://127.0.0.1:8000/fetch_brand_data", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            brand: brand,
+            platforms: ["Reddit", "News", "Mastodon"],
+            limit: 5
+          })
+        });
+
+        const data = await response.json();
+        document.getElementById("output").textContent = JSON.stringify(data, null, 2);
+      } catch (err) {
+        document.getElementById("output").textContent = "Error fetching data: " + err;
+      }
+    }
+  </script>
+</body>
+</html>

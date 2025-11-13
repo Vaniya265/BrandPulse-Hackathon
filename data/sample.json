@@ -1,0 +1,113 @@
+
+
+
+
+
+
+
+
+
+
+
+
+[
+  {"id":"1","brand":"Tesla","source":"Reddit","text":"Tesla is doing amazing work with AI and robotics!","date":"2025-10-01T10:00:00Z"},
+  {"id":"2","brand":"Tesla","source":"Twitter","text":"I had a terrible experience with my Tesla service center.","date":"2025-10-02T15:00:00Z"},
+  {"id":"3","brand":"Tesla","source":"News","text":"Tesla releases new software update for autopilot.","date":"2025-10-03T12:00:00Z"},
+
+  {"id":"4","brand":"Apple","source":"Reddit","text":"Apple's new iPhone is great but too expensive!","date":"2025-10-03T20:00:00Z"},
+  {"id":"5","brand":"Apple","source":"Twitter","text":"Battery life on my Apple laptop is terrible.","date":"2025-10-04T08:00:00Z"},
+  {"id":"6","brand":"Apple","source":"News","text":"Apple announces new MacBook Pro.","date":"2025-10-05T14:00:00Z"},
+
+  {"id":"7","brand":"Nike","source":"Twitter","text":"Nike ads are inspiring as always.","date":"2025-10-04T12:00:00Z"},
+  {"id":"8","brand":"Nike","source":"Reddit","text":"The latest Nike shoes are too pricey.","date":"2025-10-05T16:00:00Z"},
+  {"id":"9","brand":"Nike","source":"News","text":"Nike launches sustainable sportswear line.","date":"2025-10-06T09:00:00Z"},
+
+  {"id":"10","brand":"Samsung","source":"Twitter","text":"Samsung Galaxy camera is amazing!","date":"2025-10-01T11:00:00Z"},
+  {"id":"11","brand":"Samsung","source":"Reddit","text":"My Samsung phone overheats often.","date":"2025-10-02T13:00:00Z"},
+  {"id":"12","brand":"Samsung","source":"News","text":"Samsung introduces new foldable phone.","date":"2025-10-03T17:00:00Z"},
+
+  {"id":"13","brand":"Microsoft","source":"Reddit","text":"Windows 11 update is smooth and fast.","date":"2025-10-01T09:00:00Z"},
+  {"id":"14","brand":"Microsoft","source":"Twitter","text":"Microsoft Teams crashed today.","date":"2025-10-02T14:00:00Z"},
+  {"id":"15","brand":"Microsoft","source":"News","text":"Microsoft acquires new AI startup.","date":"2025-10-03T18:00:00Z"},
+
+  {"id":"16","brand":"Google","source":"Reddit","text":"Google Maps now has amazing features.","date":"2025-10-01T08:00:00Z"},
+  {"id":"17","brand":"Google","source":"Twitter","text":"Gmail keeps showing errors.","date":"2025-10-02T10:00:00Z"},
+  {"id":"18","brand":"Google","source":"News","text":"Google unveils AI-powered search updates.","date":"2025-10-03T15:00:00Z"},
+
+  {"id":"19","brand":"Amazon","source":"Reddit","text":"Amazon delivery was very fast and smooth!","date":"2025-10-01T07:00:00Z"},
+  {"id":"20","brand":"Amazon","source":"Twitter","text":"Package arrived damaged, terrible service.","date":"2025-10-02T12:00:00Z"},
+  {"id":"21","brand":"Amazon","source":"News","text":"Amazon announces new Prime benefits.","date":"2025-10-03T14:00:00Z"},
+
+  {"id":"22","brand":"Facebook","source":"Reddit","text":"Facebook groups are amazing for communities.","date":"2025-10-01T06:00:00Z"},
+  {"id":"23","brand":"Facebook","source":"Twitter","text":"Messenger keeps crashing, very frustrating.","date":"2025-10-02T11:00:00Z"},
+  {"id":"24","brand":"Facebook","source":"News","text":"Facebook launches new privacy features.","date":"2025-10-03T13:00:00Z"},
+
+  {"id":"25","brand":"Twitter","source":"Reddit","text":"Twitter Spaces are fun and engaging.","date":"2025-10-01T05:00:00Z"},
+  {"id":"26","brand":"Twitter","source":"Twitter","text":"My tweet got shadowbanned, terrible experience.","date":"2025-10-02T09:00:00Z"},
+  {"id":"27","brand":"Twitter","source":"News","text":"Twitter introduces new analytics dashboard.","date":"2025-10-03T12:00:00Z"},
+
+  {"id":"28","brand":"Netflix","source":"Reddit","text":"Netflix recommendations are amazing.","date":"2025-10-01T04:00:00Z"},
+  {"id":"29","brand":"Netflix","source":"Twitter","text":"Streaming stopped abruptly, very annoying.","date":"2025-10-02T08:00:00Z"},
+  {"id":"30","brand":"Netflix","source":"News","text":"Netflix announces new interactive series.","date":"2025-10-03T11:00:00Z"},
+
+  {"id":"31","brand":"Coca-Cola","source":"Reddit","text":"Coca-Cola marketing campaigns are creative.","date":"2025-10-01T03:00:00Z"},
+  {"id":"32","brand":"Coca-Cola","source":"Twitter","text":"Found a strange taste in my Coke, terrible!","date":"2025-10-02T07:00:00Z"},
+  {"id":"33","brand":"Coca-Cola","source":"News","text":"Coca-Cola launches new flavors.","date":"2025-10-03T10:00:00Z"},
+
+  {"id":"34","brand":"Pepsi","source":"Reddit","text":"Pepsi ads are fun and catchy.","date":"2025-10-01T02:00:00Z"},
+  {"id":"35","brand":"Pepsi","source":"Twitter","text":"Pepsi can taste bad sometimes.","date":"2025-10-02T06:00:00Z"},
+  {"id":"36","brand":"Pepsi","source":"News","text":"Pepsi introduces limited edition cans.","date":"2025-10-03T09:00:00Z"},
+
+  {"id":"37","brand":"Adidas","source":"Reddit","text":"Adidas sneakers are amazing and comfortable.","date":"2025-10-01T01:00:00Z"},
+  {"id":"38","brand":"Adidas","source":"Twitter","text":"Adidas shoes tore quickly, very disappointing.","date":"2025-10-02T05:00:00Z"},
+  {"id":"39","brand":"Adidas","source":"News","text":"Adidas launches eco-friendly shoes.","date":"2025-10-03T08:00:00Z"},
+
+  {"id":"40","brand":"Sony","source":"Reddit","text":"Sony camera quality is amazing!","date":"2025-10-01T00:00:00Z"},
+  {"id":"41","brand":"Sony","source":"Twitter","text":"Sony headphones stopped working, terrible.","date":"2025-10-02T04:00:00Z"},
+  {"id":"42","brand":"Sony","source":"News","text":"Sony announces new gaming console.","date":"2025-10-03T07:00:00Z"},
+
+  {"id":"43","brand":"LG","source":"Reddit","text":"LG TV picture quality is amazing.","date":"2025-10-01T11:00:00Z"},
+  {"id":"44","brand":"LG","source":"Twitter","text":"LG fridge malfunctioned, very bad experience.","date":"2025-10-02T15:00:00Z"},
+  {"id":"45","brand":"LG","source":"News","text":"LG launches new smart appliances.","date":"2025-10-03T12:00:00Z"},
+
+  {"id":"46","brand":"Intel","source":"Reddit","text":"Intel processors are fast and reliable.","date":"2025-10-01T10:00:00Z"},
+  {"id":"47","brand":"Intel","source":"Twitter","text":"Intel chipset caused my PC to crash, terrible.","date":"2025-10-02T15:00:00Z"},
+  {"id":"48","brand":"Intel","source":"News","text":"Intel releases new AI chip.","date":"2025-10-03T12:00:00Z"},
+
+  {"id":"49","brand":"AMD","source":"Reddit","text":"AMD graphics cards are amazing for gaming.","date":"2025-10-01T10:00:00Z"},
+  {"id":"50","brand":"AMD","source":"Twitter","text":"AMD CPU overheated during use, bad experience.","date":"2025-10-02T15:00:00Z"},
+  {"id":"51","brand":"AMD","source":"News","text":"AMD announces next-gen processors.","date":"2025-10-03T12:00:00Z"},
+
+  {"id":"52","brand":"Intel","source":"Reddit","text":"Intel AI tools are very useful.","date":"2025-10-04T10:00:00Z"},
+  {"id":"53","brand":"AMD","source":"Reddit","text":"AMD new GPUs perform amazing.","date":"2025-10-04T11:00:00Z"},
+  {"id":"54","brand":"Sony","source":"Reddit","text":"Sony headphones are amazing.","date":"2025-10-04T12:00:00Z"},
+
+  {"id":"55","brand":"Nike","source":"Twitter","text":"Nike customer service is terrible today.","date":"2025-10-05T10:00:00Z"},
+  {"id":"56","brand":"Coca-Cola","source":"Twitter","text":"Coca-Cola taste is amazing.","date":"2025-10-05T11:00:00Z"},
+  {"id":"57","brand":"Tesla","source":"News","text":"Tesla opens new showroom.","date":"2025-10-05T12:00:00Z"},
+
+  {"id":"58","brand":"Apple","source":"News","text":"Apple Watch is amazing!","date":"2025-10-05T13:00:00Z"},
+  {"id":"59","brand":"Google","source":"Twitter","text":"Google Assistant is terrible sometimes.","date":"2025-10-05T14:00:00Z"},
+  {"id":"60","brand":"Microsoft","source":"News","text":"Microsoft Azure is performing great.","date":"2025-10-05T15:00:00Z"},
+
+  {"id":"61","brand":"Facebook","source":"Reddit","text":"Facebook interface is amazing.","date":"2025-10-05T16:00:00Z"},
+  {"id":"62","brand":"Twitter","source":"Reddit","text":"Twitter feed is terrible today.","date":"2025-10-05T17:00:00Z"},
+  {"id":"63","brand":"Netflix","source":"News","text":"Netflix streaming quality is amazing.","date":"2025-10-05T18:00:00Z"},
+
+  {"id":"64","brand":"Pepsi","source":"Reddit","text":"Pepsi is amazing!","date":"2025-10-05T19:00:00Z"},
+  {"id":"65","brand":"Adidas","source":"News","text":"Adidas launches new sneakers.","date":"2025-10-05T20:00:00Z"},
+  {"id":"66","brand":"LG","source":"Reddit","text":"LG washing machine is amazing.","date":"2025-10-05T21:00:00Z"},
+
+  {"id":"67","brand":"Intel","source":"Twitter","text":"Intel CPU is terrible.","date":"2025-10-05T22:00:00Z"},
+  {"id":"68","brand":"AMD","source":"News","text":"AMD Radeon performs great.","date":"2025-10-05T23:00:00Z"},
+  {"id":"69","brand":"Sony","source":"News","text":"Sony launches new camera.","date":"2025-10-06T00:00:00Z"},
+
+  {"id":"70","brand":"Nike","source":"Reddit","text":"Nike sneakers are amazing!","date":"2025-10-06T01:00:00Z"},
+  {"id":"71","brand":"Coca-Cola","source":"News","text":"Coca-Cola summer campaign is amazing.","date":"2025-10-06T02:00:00Z"},
+  {"id":"72","brand":"Tesla","source":"Twitter","text":"Tesla autopilot works great!","date":"2025-10-06T03:00:00Z"},
+
+  {"id":"73","brand":"Apple","source":"Reddit","text":"Apple iPad is amazing!","date":"2025-10-06T04:00:00Z"},
+  {"id":"74","brand":"Google","source":"News","text":"Google Cloud performance is amazing.","date":"2025-10-06T05:00:00Z"},
+  {"id":"75","brand":"Microsoft","source":"Twitter","text":"Microsoft Surface is terrible today.","date":"2025-10-06T06:00:00Z"}
+]
